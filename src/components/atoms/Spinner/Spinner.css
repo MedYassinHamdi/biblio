@@ -1,0 +1,37 @@
+.atomic-spinner {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--color-text-muted);
+}
+
+.atomic-spinner__circle {
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 2px solid var(--color-border);
+    border-top-color: var(--color-primary);
+    border-radius: 50%;
+    animation: atomic-spinner-turn 0.8s linear infinite;
+}
+
+.atomic-spinner--small .atomic-spinner__circle {
+    width: 0.9rem;
+    height: 0.9rem;
+}
+
+.atomic-spinner--small .atomic-spinner__label {
+    font-size: 0.875rem;
+}
+
+@keyframes atomic-spinner-turn {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* People who ask their system for less motion get a still circle */
+@media (prefers-reduced-motion: reduce) {
+    .atomic-spinner__circle {
+        animation: none;
+    }
+}

@@ -1,0 +1,23 @@
+.atomic-link {
+    padding: 0.25rem 0;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--color-text);
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease-in-out, border-color 0.2s ease-in-out;
+}
+
+.atomic-link:hover {
+    color: var(--color-primary);
+}
+
+.atomic-link:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+.atomic-link--active {
+    color: var(--color-primary);
+    border-bottom-color: var(--color-primary);
+}

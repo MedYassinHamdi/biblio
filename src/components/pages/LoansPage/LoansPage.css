@@ -1,0 +1,30 @@
+/* Form on the left, list on the right. One column on smaller screens */
+.loans-layout {
+    display: grid;
+    grid-template-columns: minmax(18rem, 22rem) minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+}
+
+.loans-layout__toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.loans-layout__toolbar .page-section__title {
+    margin-bottom: 0;
+}
+
+.loans-layout__filter {
+    width: 12rem;
+}
+
+@media (max-width: 900px) {
+    .loans-layout {
+        grid-template-columns: 1fr;
+    }
+}

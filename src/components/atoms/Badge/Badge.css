@@ -1,0 +1,29 @@
+.atomic-badge {
+    display: inline-block;
+    padding: 0.15rem 0.6rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+    border-radius: 999px;
+}
+
+.atomic-badge--neutral {
+    color: var(--color-text-muted);
+    background-color: var(--color-surface-muted);
+}
+
+.atomic-badge--success {
+    color: var(--color-primary);
+    background-color: var(--color-primary-soft);
+}
+
+.atomic-badge--warning {
+    color: var(--color-warning-text);
+    background-color: var(--color-warning-bg);
+}
+
+.atomic-badge--danger {
+    color: var(--color-danger-text);
+    background-color: var(--color-danger-bg);
+}

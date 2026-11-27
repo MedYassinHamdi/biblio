@@ -1,0 +1,16 @@
+.atomic-clock {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    color: var(--color-text-muted);
+}
+
+.atomic-clock__date::first-letter {
+    text-transform: uppercase;
+}
+
+.atomic-clock__time {
+    font-weight: 600;
+    color: var(--color-text);
+    font-variant-numeric: tabular-nums;
+}

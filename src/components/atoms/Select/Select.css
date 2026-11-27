@@ -1,0 +1,25 @@
+.atomic-select {
+    width: 100%;
+    padding: 0.625rem 0.875rem;
+    color: var(--color-text);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.atomic-select:focus-visible {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-focus-ring);
+}
+
+.atomic-select:disabled {
+    background-color: var(--color-surface-muted);
+    cursor: not-allowed;
+}
+
+.atomic-select--error {
+    border-color: var(--color-danger);
+}

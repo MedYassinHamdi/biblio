@@ -1,0 +1,29 @@
+.confirm-dialog {
+    width: min(26rem, calc(100vw - 2rem));
+    padding: 1.5rem;
+    color: var(--color-text);
+    background-color: var(--color-surface);
+    border: 0;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.confirm-dialog::backdrop {
+    background-color: rgba(27, 36, 32, 0.45);
+}
+
+.confirm-dialog__title {
+    font-size: 1.15rem;
+}
+
+.confirm-dialog__message {
+    margin-top: 0.5rem;
+    color: var(--color-text-muted);
+}
+
+.confirm-dialog__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+}

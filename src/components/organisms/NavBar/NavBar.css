@@ -1,0 +1,32 @@
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+}
+
+/* Phones: logo + user on the first row, links on a second row that scrolls sideways */
+@media (max-width: 640px) {
+    .navbar {
+        padding: 0.75rem 1rem;
+    }
+
+    .navbar .nav-links {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .navbar .nav-links__list {
+        flex-wrap: nowrap;
+        gap: 1.25rem;
+    }
+
+    .navbar .user-menu__name {
+        display: none;
+    }
+}

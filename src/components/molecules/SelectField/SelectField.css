@@ -1,0 +1,10 @@
+.select-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.375rem;
+}
+
+.select-field__error {
+    font-size: 0.85rem;
+    color: var(--color-danger-text);
+}

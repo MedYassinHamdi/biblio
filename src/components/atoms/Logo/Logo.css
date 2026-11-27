@@ -1,0 +1,12 @@
+.atomic-logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    text-decoration: none;
+    letter-spacing: -0.02em;
+}
+
+.atomic-logo:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}

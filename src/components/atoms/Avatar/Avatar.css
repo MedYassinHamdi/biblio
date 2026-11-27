@@ -1,0 +1,29 @@
+.atomic-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+    font-weight: 700;
+    color: var(--color-on-primary);
+    background-color: var(--color-primary);
+}
+
+.atomic-avatar--small {
+    width: 2rem;
+    height: 2rem;
+    font-size: 0.75rem;
+}
+
+.atomic-avatar--medium {
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 0.9rem;
+}
+
+.atomic-avatar--large {
+    width: 4rem;
+    height: 4rem;
+    font-size: 1.4rem;
+}

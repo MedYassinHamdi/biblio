@@ -1,0 +1,32 @@
+[
+    {
+        "id": "1",
+        "name": "Mohamed Ali",
+        "email": "mohamed.ali@example.com",
+        "city": "Tunis"
+    },
+    {
+        "id": "2",
+        "name": "Amine Trabelsi",
+        "email": "amine.trabelsi@example.com",
+        "city": "Sfax"
+    },
+    {
+        "id": "3",
+        "name": "Sara Ben Salah",
+        "email": "sara.bensalah@example.com",
+        "city": "Sousse"
+    },
+    {
+        "id": "4",
+        "name": "Yasmine Gharbi",
+        "email": "yasmine.gharbi@example.com",
+        "city": "Nabeul"
+    },
+    {
+        "id": "5",
+        "name": "Islem Haddad",
+        "email": "islem.haddad@example.com",
+        "city": "Tunis"
+    }
+]

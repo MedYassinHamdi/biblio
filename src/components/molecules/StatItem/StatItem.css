@@ -1,0 +1,27 @@
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.stat-item__label {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+}
+
+.stat-item__value {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+}
+
+.stat-item--danger .stat-item__value {
+    color: var(--color-danger-text);
+}
+
+.stat-item__hint {
+    margin: 0;
+}

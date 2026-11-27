@@ -1,0 +1,80 @@
+.atomic-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 1rem;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out, border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.atomic-button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+}
+
+/* Small "press" effect on click */
+.atomic-button:active:not(:disabled) {
+    transform: translateY(1px);
+}
+
+.atomic-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.atomic-button--primary {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+    border: 1px solid var(--color-primary);
+}
+
+.atomic-button--primary:hover:not(:disabled) {
+    background-color: var(--color-primary-hover);
+    border-color: var(--color-primary-hover);
+}
+
+.atomic-button--secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-on-primary);
+    border: 1px solid var(--color-secondary);
+}
+
+.atomic-button--secondary:hover:not(:disabled) {
+    background-color: var(--color-secondary-hover);
+    border-color: var(--color-secondary-hover);
+}
+
+/* Red button for actions that delete something */
+.atomic-button--danger {
+    background-color: var(--color-danger);
+    color: var(--color-on-primary);
+    border: 1px solid var(--color-danger);
+}
+
+.atomic-button--danger:hover:not(:disabled) {
+    background-color: var(--color-danger-hover);
+    border-color: var(--color-danger-hover);
+}
+
+/* Discreet button (Annuler, Voir...) */
+.atomic-button--ghost {
+    background-color: transparent;
+    color: var(--color-text);
+    border: 1px solid var(--color-border-strong);
+}
+
+.atomic-button--ghost:hover:not(:disabled) {
+    background-color: var(--color-surface-muted);
+}
+
+/* Smaller button, used inside tables */
+.atomic-button--small {
+    padding: 0.3rem 0.65rem;
+    font-size: 0.875rem;
+}
